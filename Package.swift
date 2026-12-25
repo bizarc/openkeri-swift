@@ -9,8 +9,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "COpenKERI",
-            url: "https://github.com/bizarc/openkeri/releases/download/packages-v0.1.0/OpenKERIC.xcframework.zip",
-            checksum: "eb7758fbde442892dd9c502dc4b9c75fce0a511d17d4ffd2ca4a05396cd36e81"),
+            url: "https://github.com/bizarc/openkeri/releases/download/packages-v0.1.1/OpenKERIC.xcframework.zip",
+            checksum: "02c41039602e9f3108643e7702211517bb960fbf1d82b19e7cfb291f7e0a5e1f"),
         .target(name: "OpenKERI", dependencies: ["COpenKERI"]),
     ]
 )
